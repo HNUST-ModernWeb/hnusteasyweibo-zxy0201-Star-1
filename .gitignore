@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# IDE
+.idea/
+*.iml
+
+# Build outputs
+target/
+dist/
+build/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Node installer
+node-v20.11.0-win-x64/
+node.zip
+node_installer.msi
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Classpath
+classpath.txt
